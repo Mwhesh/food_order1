@@ -1,0 +1,287 @@
+*margin{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.wrapper{
+    padding : 20px;
+    width: 95%;
+    margin: 0% auto;
+
+}
+.wrapper1{
+    padding : 20px;
+    width: 100%;
+    margin: 0% auto;
+}
+
+.menu ul{
+    list-style-type: none;
+
+}
+.menu ul li{
+    display: inline;
+    padding: 1%;
+
+} 
+.menu ul li a{
+    text-decoration: none;
+    color:#ff6b81;
+    font-weight: bold;
+} 
+.menu ul li a:hover{
+    color :#ff4757;
+}
+
+
+.main_content{
+    background-color: #f1f2f6;
+    padding: 3% 0%;
+}
+.main-content{
+    background-color: #f1f2f6;
+    padding: 3% 0%;
+}
+.main-content1{
+    background-color: #f1f2f6;
+}
+.col-4{
+    width: 18%;
+    background-color:whitesmoke;
+    margin : 1%;
+    padding: 2%;
+    float: left;
+}
+
+
+.text-center{
+    text-align: center;
+
+}
+
+.tbl-full{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: center;
+}
+.tbl-full tr{
+   
+    text-align: center;
+}
+.tbl-full th, .tbl-full td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+.tbl-full th {
+    background-color: #f4f4f4;
+    color:#ff6b81;
+    font-weight: bold;
+}
+.tbl-full tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+.tbl-full tr:hover {
+    background-color: #f1f1f1;
+}
+.tbl-full1{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: center;
+}
+.tbl-full1 tr{
+   
+    text-align: center;
+}
+.tbl-full1 th, .tbl-full1 td {
+    border: 1px solid #ddd;
+    padding: 20px;
+    white-space: nowrap;
+}
+.tbl-full1 th {
+    background-color: #f4f4f4;
+    color:#ff6b81;
+    font-weight: bold;
+}
+.tbl-full1 tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+.tbl-full1 tr:hover {
+    background-color: #f1f1f1;
+}
+.tbl-full1 tr td img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.tbl-full1 tr td a{
+    text-decoration: none;
+    color: #ff6b81;
+}
+.tbl-full1 tr td a:hover{
+    color: #ff4757;
+}  
+
+.tbl tr tr{
+    border-bottom: 1px solid black;
+    padding: 1%;
+    text-align: left;
+}
+.tbl tr td{
+    padding: 1%;
+    border-bottom: 1px solid black;
+}
+.tbl-30{
+    width: 50%;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.tbl-30 td {
+    padding: 10px;
+}
+.tbl-30 input[type="text"],
+.tbl-30 input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.tbl-30 input[type="radio"] {
+    margin-right: 5px;
+}
+.tbl-30 .btn-secondary {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.tbl-30 .btn-secondary:hover {
+    background-color: #45a049;
+}
+.btn-primary{
+    background-color: #ff6b81;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-primary:hover{
+    background-color: #ff4757;
+}
+.btn-thirdary{
+    background-color:#ff6b81;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-thirdary:hover{
+    background-color: #ba21b7;
+}
+.btn-secondary{
+    background-color: #ff6b81;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-secondary:hover{
+    background-color: #ff4757;
+}
+.btn-thirdary2{
+    text-align: left;;
+    background-color: #ff6b81;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-thirdary2:hover{
+    background-color: #ff4757;
+}  
+
+
+.btn-danger{
+    background-color: #f0340a;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-danger:hover{
+    background-color: #490303;
+}
+.btn-danger2{
+    background-color: #f0340a;
+    padding : 1% ;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.btn-danger2:hover{
+    background-color: #490303;
+
+}
+
+.clearfix{
+    float: none;
+    clear: both;
+}
+
+
+
+
+.footer{
+    background-color: #ff4757;
+    color: white;
+    text-align: center;
+}
+
+/* Adjusting inconsistent button styles */
+.btn-thirdary2 {
+    background-color: #ff6b81;
+    color: white;
+}
+.btn-thirdary2:hover {
+    background-color: #ff4757;
+}
+
+.btn-secondary {
+    background-color: #ff6b81;
+    color: white;
+}
+.btn-secondary:hover {
+    background-color: #ff4757;
+}
+
+/* Adding responsive styles */
+@media only screen and (max-width:768px) {
+    .wrapper, .wrapper1 {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .tbl-full, .tbl-full1 {
+        font-size: 14px;
+    }
+
+    .btn-primary, .btn-secondary, .btn-thirdary, .btn-danger {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+}
